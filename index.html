@@ -8,12 +8,11 @@
         :root {
             --bg-top: #80B3DC;
             --bg-bottom: #4D7BA8;
-            --card-bg: rgba(255, 255, 255, 0.94);
+            --card-bg: rgba(255, 255, 255, 0.95);
             --text-main: #243342;
             --text-muted: #5A6E82;
             --accent-peach: #F7BCA6;
             --accent-peach-dark: #D97E64;
-            --accent-gold: #E5A93C;
         }
 
         * {
@@ -38,10 +37,10 @@
             max-width: 820px;
             background: var(--card-bg);
             border-radius: 28px;
-            padding: 40px 32px;
-            box-shadow: 0 20px 50px rgba(15, 30, 45, 0.25);
+            padding: 44px 36px;
+            box-shadow: 0 20px 50px rgba(15, 30, 45, 0.22);
             backdrop-filter: blur(16px);
-            border: 1px solid rgba(255, 255, 255, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.65);
         }
 
         .header {
@@ -49,12 +48,6 @@
             margin-bottom: 36px;
             border-bottom: 2px solid rgba(247, 188, 166, 0.35);
             padding-bottom: 24px;
-        }
-
-        .logo-badge {
-            display: inline-block;
-            font-size: 34px;
-            margin-bottom: 10px;
         }
 
         h1 {
@@ -75,11 +68,11 @@
             display: flex;
             justify-content: center;
             gap: 12px;
-            margin-top: 16px;
+            margin-top: 18px;
         }
 
         .lang-btn {
-            padding: 6px 14px;
+            padding: 7px 16px;
             border-radius: 20px;
             background: #EDF3F8;
             color: var(--text-main);
@@ -96,7 +89,7 @@
         }
 
         section {
-            margin-bottom: 30px;
+            margin-bottom: 32px;
         }
 
         h2 {
@@ -104,9 +97,6 @@
             font-weight: 700;
             color: #1F2D3D;
             margin-bottom: 12px;
-            display: flex;
-            align-items: center;
-            gap: 8px;
         }
 
         p, li {
@@ -124,7 +114,7 @@
         .highlight-box {
             background: #FFF7F2;
             border-left: 4px solid var(--accent-peach);
-            padding: 14px 16px;
+            padding: 14px 18px;
             border-radius: 0 14px 14px 0;
             margin: 16px 0;
         }
@@ -161,10 +151,9 @@
 
 <div class="container">
     <div class="header">
-        <div class="logo-badge">📚✨</div>
         <h1>Carmen: Cozy Book Tracker</h1>
-        <div class="subtitle">Gizlilik Politikası & Kullanım Koşulları (Privacy Policy & Terms)</div>
-        <div class="subtitle" style="margin-top: 4px;">Son Güncelleme / Last Updated: 19 Kasım 2026</div>
+        <div class="subtitle">Gizlilik Politikası & Kullanım Koşulları / Privacy Policy & Terms</div>
+        <div class="subtitle" style="margin-top: 4px;">Son Güncelleme / Last Updated: 20 Kasım 2026</div>
         <div class="lang-switch">
             <a href="#turkish-section" class="lang-btn active">Türkçe</a>
             <a href="#english-section" class="lang-btn">English</a>
@@ -174,40 +163,40 @@
     <!-- TÜRKÇE BÖLÜM -->
     <div id="turkish-section">
         <section>
-            <h2>1. Genel Bakış ve Temel İlkemiz</h2>
-            <p><strong>Carmen: Cozy Book Tracker</strong> ("Uygulama"), kullanıcılarının gizliliğine en üst düzeyde saygı duyar. Uygulamamızın temel felsefesi gereği; kişisel okuma verileriniz, çizimleriniz, kütüphaneniz ve hedefleriniz <strong>yalnızca size aittir</strong>.</p>
+            <h2>1. Genel Bakış ve Temel İlke</h2>
+            <p><strong>Carmen: Cozy Book Tracker</strong> ("Uygulama"), kullanıcı gizliliğini temel bir hak olarak kabul eder. Uygulamanın çalışma prensibi gereği kişisel okuma verileriniz, çizimleriniz, kütüphaneniz ve hedefleriniz tamamen size aittir.</p>
             <div class="highlight-box">
-                <p>🔒 <strong>Sıfır Sunucu Kaydı:</strong> Kitaplarınız, okuma süreleriniz ve notlarınız hiçbir harici sunucuda saklanmaz; yalnızca kendi cihazınızdaki güvenli yerel veritabanında (Apple SwiftData & Keychain) barındırılır.</p>
+                <p><strong>Yerel Depolama İlkesi:</strong> Kitaplarınız, okuma süreleriniz, hedefleriniz ve notlarınız hiçbir harici sunucuya iletilmez veya saklanmaz. Tüm veriler yalnızca kendi cihazınızda yerel olarak (Apple SwiftData & Keychain) barındırılır.</p>
             </div>
         </section>
 
         <section>
             <h2>2. Toplanan ve İşlenen Veriler</h2>
             <ul>
-                <li><strong>Kişisel Okuma Verileri:</strong> Eklediğiniz kitap adları, yazarlar, sayfa sayıları, sırt boyamaları ve okuma seans süreleri sadece cihazınızda yerel olarak saklanır.</li>
-                <li><strong>Kamera Erişimi:</strong> Uygulama, yalnızca kitapların arkasındaki barkodları (ISBN) tarayabilmeniz için kamera izni ister. Kamera görüntüsü kesinlikle kaydedilmez, depolanmaz ve hiçbir üçüncü tarafa iletilmez.</li>
-                <li><strong>Analitik & Çökme Verileri:</strong> Uygulama performansını iyileştirmek amacıyla Apple'ın standart anonim hata ve çökme raporları haricinde hiçbir izleme (tracking) aracı kullanılmaz.</li>
+                <li><strong>Kişisel Okuma Verileri:</strong> Eklediğiniz kitap başlıkları, yazarlar, sayfa sayıları, sırt boyamaları ve okuma seans süreleri cihazınızda yerel olarak saklanır.</li>
+                <li><strong>Kamera Erişimi:</strong> Uygulama, yalnızca kitapların arkasındaki barkodları (ISBN) okuyabilmeniz amacıyla kamera izni talep eder. Kamera görüntüsü kaydedilmez, depolanmaz ve hiçbir üçüncü tarafa aktarılmaz.</li>
+                <li><strong>Analitik & Çökme Verileri:</strong> Uygulama içerisinde herhangi bir üçüncü taraf izleme veya takip kütüphanesi yer almaz. Yalnızca Apple'ın işletim sistemi düzeyinde sunduğu anonim çökme raporları temel alınır.</li>
             </ul>
         </section>
 
         <section>
-            <h2>3. Uygulama İçi Satın Almalar & Abonelikler (Carmen Plus)</h2>
-            <p>Carmen Plus ayrıcalıkları (sınırsız kütüphane dolapları, özel dekorlar vb.) Apple StoreKit altyapısı üzerinden sunulur.</p>
+            <h2>3. Uygulama İçi Satın Almalar ve Abonelikler (Carmen Plus)</h2>
+            <p>Carmen Plus özellikleri Apple StoreKit altyapısı üzerinden kullanıcılara sunulur.</p>
             <ul>
-                <li>Tüm ödeme işlemleri doğrudan Apple App Store tarafından güvenle gerçekleştirilir. Geliştirici olarak kredi kartı, fatura adresi veya ödeme bilgilerinize hiçbir zaman erişemeyiz.</li>
-                <li>Satın aldığınız veya abone olduğunuz paketleri, cihaz değiştirmeniz durumunda dilediğiniz zaman uygulama içerisindeki <strong>"Satın Alımları Geri Yükle" (Restore Purchases)</strong> butonunu kullanarak geri yükleyebilirsiniz.</li>
+                <li>Ödeme işlemleri doğrudan Apple App Store güvencesiyle tamamlanır. Geliştirici olarak kredi kartı, fatura bilgisi veya ödeme ayrıntılarına erişimimiz bulunmamaktadır.</li>
+                <li>Geçmişte satın aldığınız paketleri, cihaz değişikliği veya yeniden kurulum durumlarında uygulama içindeki <strong>"Satın Alımları Geri Yükle" (Restore Purchases)</strong> seçeneği ile dilediğiniz zaman tekrar aktif edebilirsiniz.</li>
             </ul>
         </section>
 
         <section>
-            <h2>4. Reklamlar (Ücretsiz Sürüm)</h2>
-            <p>Uygulamanın ücretsiz sürümünde Google AdMob reklamları gösterilebilir. Google, ilgili reklamları sunabilmek adına anonim cihaz kimliklerini kendi gizlilik ilkeleri doğrultusunda işleyebilir.</p>
+            <h2>4. Reklamlar ve Tanıtımlar</h2>
+            <p>Uygulama içerisinde Google AdMob dahil olmak üzere hiçbir üçüncü taraf reklam ağı veya izleyici kod bulunmamaktadır. Uygulamada yalnızca geliştiricinin kendi ekosistemindeki diğer uygulamalar veya güncellemeler hakkında dahili tanıtım duyuruları yer alabilir. Bu tanıtımlar sırasında hiçbir kişisel veri toplanmaz veya paylaşılmaz.</p>
         </section>
 
         <section>
-            <h2>5. İletişim & Destek</h2>
-            <p>Gizlilik politikamız veya uygulamayla ilgili herhangi bir sorunuz için bize her zaman ulaşabilirsiniz:</p>
-            <p>📧 <strong>E-posta:</strong> <a href="mailto:efsabolukbas@gmail.com">efsabolukbas@gmail.com</a></p>
+            <h2>5. İletişim ve Destek</h2>
+            <p>Gizlilik politikası veya uygulama ile ilgili her türlü soru, öneri ve talepleriniz için bize ulaşabilirsiniz:</p>
+            <p><strong>E-posta:</strong> <a href="mailto:efsas06@icloud.com">efsas06@icloud.com</a></p>
         </section>
     </div>
 
@@ -217,35 +206,39 @@
     <div id="english-section">
         <section>
             <h2>1. Privacy Overview</h2>
-            <p><strong>Carmen: Cozy Book Tracker</strong> ("Application") is committed to protecting your privacy. Our core philosophy is simple: your reading journey, personal book collection, drawings, and habits belong solely to you.</p>
+            <p><strong>Carmen: Cozy Book Tracker</strong> ("Application") respects your privacy. Our core philosophy is straightforward: your reading habits, library collection, notes, and progress belong exclusively to you.</p>
             <div class="highlight-box">
-                <p>🔒 <strong>Zero External Servers:</strong> Your books, reading sessions, and notes are not transmitted to or stored on any external servers. Everything is stored locally on your device using Apple SwiftData and secure local vaults.</p>
+                <p><strong>Local Storage Principle:</strong> Your books, reading sessions, timers, and notes are never transmitted to or stored on external servers. Everything is stored locally on your physical device using Apple SwiftData and secure local vaults.</p>
             </div>
         </section>
 
         <section>
-            <h2>2. Data Collection & Permissions</h2>
+            <h2>2. Data Collection & Device Permissions</h2>
             <ul>
-                <li><strong>Personal Reading Data:</strong> Book titles, authors, page counts, spine drawings, and reading timers are stored offline on your physical device.</li>
-                <li><strong>Camera Access:</strong> The app requests camera permission solely to scan ISBN barcodes on physical books. No images or camera feeds are ever recorded, saved, or uploaded.</li>
-                <li><strong>Analytics:</strong> We do not track you across apps or websites. Only standard, privacy-preserving Apple crash diagnostics may be collected if enabled in your iOS settings.</li>
+                <li><strong>Personal Reading Data:</strong> Book titles, authors, page counts, spine drawings, and reading duration are kept offline on your device.</li>
+                <li><strong>Camera Access:</strong> The app requests camera permission solely to scan ISBN barcodes on physical books. No images or camera feeds are ever recorded, stored, or transmitted.</li>
+                <li><strong>Analytics:</strong> No third-party tracking or behavioral analytics SDKs are utilized.</li>
             </ul>
         </section>
 
         <section>
             <h2>3. In-App Purchases (Carmen Plus)</h2>
-            <p>Carmen Plus subscriptions and purchases are processed exclusively through Apple’s StoreKit framework.</p>
+            <p>Carmen Plus purchases and features are handled directly via Apple's StoreKit framework.</p>
             <ul>
-                <li>Payment will be charged to your Apple ID account at confirmation of purchase.</li>
-                <li>We never have access to your credit card or financial information.</li>
-                <li>You can restore your past purchases anytime via the <strong>"Restore Purchases"</strong> button inside the app.</li>
+                <li>Payment is processed securely by Apple App Store. The developer does not have access to your payment or credit card details.</li>
+                <li>Purchases can be restored anytime on any device via the <strong>"Restore Purchases"</strong> button within the app.</li>
             </ul>
         </section>
 
         <section>
-            <h2>4. Contact Us</h2>
-            <p>If you have any questions regarding this Privacy Policy or support inquiries, please contact us at:</p>
-            <p>📧 <strong>Email:</strong> <a href="mailto:efsabolukbas@gmail.com">efsabolukbas@gmail.com</a></p>
+            <h2>4. Advertisements & Promotions</h2>
+            <p>The Application does not contain any third-party advertising networks or tracking software (such as Google AdMob). Only internal house announcements regarding the developer's own apps or updates may be displayed, with zero data collection involved.</p>
+        </section>
+
+        <section>
+            <h2>5. Contact & Support</h2>
+            <p>For any privacy inquiries or support requests, please contact us at:</p>
+            <p><strong>Email:</strong> <a href="mailto:efsas06@icloud.com">efsas06@icloud.com</a></p>
         </section>
     </div>
 

@@ -153,7 +153,7 @@
     <div class="header">
         <h1>Carmen: Cozy Book Tracker</h1>
         <div class="subtitle">Gizlilik Politikası & Kullanım Koşulları / Privacy Policy & Terms</div>
-        <div class="subtitle" style="margin-top: 4px;">Son Güncelleme / Last Updated: 20 Kasım 2026</div>
+        <div class="subtitle" style="margin-top: 4px;">Son Güncelleme / Last Updated: 29 Kasım 2026</div>
         <div class="lang-switch">
             <a href="#turkish-section" class="lang-btn active">Türkçe</a>
             <a href="#english-section" class="lang-btn">English</a>
@@ -166,7 +166,7 @@
             <h2>1. Genel Bakış ve Temel İlke</h2>
             <p><strong>Carmen: Cozy Book Tracker</strong> ("Uygulama"), kullanıcı gizliliğini temel bir hak olarak kabul eder. Uygulamanın çalışma prensibi gereği kişisel okuma verileriniz, çizimleriniz, kütüphaneniz ve hedefleriniz tamamen size aittir.</p>
             <div class="highlight-box">
-                <p><strong>Yerel Depolama İlkesi:</strong> Kitaplarınız, okuma süreleriniz, hedefleriniz ve notlarınız hiçbir harici sunucuya iletilmez veya saklanmaz. Tüm veriler yalnızca kendi cihazınızda yerel olarak (Apple SwiftData & Keychain) barındırılır.</p>
+                <p><strong>Yerel Depolama İlkesi:</strong> Kütüphaneniz, okuma süreleriniz, çizimleriniz ve hedefleriniz hiçbir merkezi geliştirici sunucusunda saklanmaz. Tüm kişisel veriler yalnızca kendi cihazınızda yerel olarak (Apple SwiftData & Keychain) barındırılır.</p>
             </div>
         </section>
 
@@ -174,28 +174,37 @@
             <h2>2. Toplanan ve İşlenen Veriler</h2>
             <ul>
                 <li><strong>Kişisel Okuma Verileri:</strong> Eklediğiniz kitap başlıkları, yazarlar, sayfa sayıları, sırt boyamaları ve okuma seans süreleri cihazınızda yerel olarak saklanır.</li>
-                <li><strong>Kamera Erişimi:</strong> Uygulama, yalnızca kitapların arkasındaki barkodları (ISBN) okuyabilmeniz amacıyla kamera izni talep eder. Kamera görüntüsü kaydedilmez, depolanmaz ve hiçbir üçüncü tarafa aktarılmaz.</li>
+                <li><strong>Kamera Erişimi & ISBN Sorguları:</strong> Uygulama, yalnızca kitapların arkasındaki barkodları (ISBN) okuyabilmeniz amacıyla kamera izni talep eder. Kamera görüntüsü kaydedilmez, depolanmaz ve paylaşılmaz. Barkod veya ISBN ile kitap bilgisi aradığınızda, kitap adı, yazar ve sayfa sayısını otomatik doldurmak için <em>yalnızca sorgulanan ISBN numarası</em> (herhangi bir kişisel veya cihaz kimliği olmadan) HTTPS üzerinden halka açık kitap kataloglarına (D&amp;R, Google Books ve Open Library) iletilir.</li>
                 <li><strong>Analitik & Çökme Verileri:</strong> Uygulama içerisinde herhangi bir üçüncü taraf izleme veya takip kütüphanesi yer almaz. Yalnızca Apple'ın işletim sistemi düzeyinde sunduğu anonim çökme raporları temel alınır.</li>
             </ul>
         </section>
 
         <section>
-            <h2>3. Uygulama İçi Satın Almalar ve Abonelikler (Carmen Plus)</h2>
-            <p>Carmen Plus özellikleri Apple StoreKit altyapısı üzerinden kullanıcılara sunulur.</p>
+            <h2>3. Ücretsiz Kullanım ve Geçmiş Satın Alımlar</h2>
+            <p><strong>Carmen: Cozy Book Tracker</strong> tamamen ücretsiz bir uygulamadır; uygulama içinde yeni bir ücretli abonelik veya uygulama içi satın alma sunulmamaktadır.</p>
             <ul>
-                <li>Ödeme işlemleri doğrudan Apple App Store güvencesiyle tamamlanır. Geliştirici olarak kredi kartı, fatura bilgisi veya ödeme ayrıntılarına erişimimiz bulunmamaktadır.</li>
-                <li>Geçmişte satın aldığınız paketleri, cihaz değişikliği veya yeniden kurulum durumlarında uygulama içindeki <strong>"Satın Alımları Geri Yükle" (Restore Purchases)</strong> seçeneği ile dilediğiniz zaman tekrar aktif edebilirsiniz.</li>
+                <li>Önceki sürümlerde ömür boyu erişim (Lifetime) paketi satın almış mevcut kullanıcıların hakları, Apple StoreKit 2 üzerinden yalnızca salt-okunur yetki kontrolüyle otomatik olarak korunmaya devam eder.</li>
+                <li>Geçmiş işlemlerin tamamı Apple App Store güvencesiyle yürütülmüştür; geliştirici olarak kredi kartı, fatura veya ödeme bilgilerine hiçbir şekilde erişimimiz bulunmamaktadır.</li>
             </ul>
         </section>
 
         <section>
-            <h2>4. Reklamlar ve Tanıtımlar</h2>
-            <p>Uygulama içerisinde Google AdMob dahil olmak üzere hiçbir üçüncü taraf reklam ağı veya izleyici kod bulunmamaktadır. Uygulamada yalnızca geliştiricinin kendi ekosistemindeki diğer uygulamalar veya güncellemeler hakkında dahili tanıtım duyuruları yer alabilir. Bu tanıtımlar sırasında hiçbir kişisel veri toplanmaz veya paylaşılmaz.</p>
+            <h2>4. Reklamlar ve İzleyiciler</h2>
+            <p>Uygulama tamamen reklamsızdır. İçerisinde Google AdMob dahil olmak üzere hiçbir üçüncü taraf reklam ağı, tanıtım afişi veya kullanıcı izleme kodu bulunmamaktadır.</p>
         </section>
 
         <section>
-            <h2>5. İletişim ve Destek</h2>
-            <p>Gizlilik politikası veya uygulama ile ilgili her türlü soru, öneri ve talepleriniz için bize ulaşabilirsiniz:</p>
+            <h2>5. Kullanım Koşulları (EULA)</h2>
+            <ul>
+                <li>Uygulama, kişisel ve ticari olmayan okuma takibi amacıyla ücretsiz olarak sunulmaktadır ve <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple Standart Lisanslı Uygulama Son Kullanıcı Lisans Sözleşmesi (Standard EULA)</a> hükümlerine tabidir.</li>
+                <li>Önceki sürümlerde Apple App Store üzerinden yapılmış tüm satın alımların faturalandırma ve iade süreçleri Apple App Store politikalarına tabidir.</li>
+                <li>Uygulamadaki tüm özgün piksel sanatları, karakter tasarımları (Carmen) ve arayüz bileşenleri geliştiricinin fikri mülkiyetidir.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>6. İletişim ve Destek</h2>
+            <p>Gizlilik politikası, kullanım koşulları veya uygulama ile ilgili her türlü soru, öneri ve talepleriniz için bize ulaşabilirsiniz:</p>
             <p><strong>E-posta:</strong> <a href="mailto:efsas06@icloud.com">efsas06@icloud.com</a></p>
         </section>
     </div>
@@ -208,7 +217,7 @@
             <h2>1. Privacy Overview</h2>
             <p><strong>Carmen: Cozy Book Tracker</strong> ("Application") respects your privacy. Our core philosophy is straightforward: your reading habits, library collection, notes, and progress belong exclusively to you.</p>
             <div class="highlight-box">
-                <p><strong>Local Storage Principle:</strong> Your books, reading sessions, timers, and notes are never transmitted to or stored on external servers. Everything is stored locally on your physical device using Apple SwiftData and secure local vaults.</p>
+                <p><strong>Local Storage Principle:</strong> Your library, reading sessions, timers, and artwork are never uploaded to or stored on developer servers. Everything is stored locally on your device using Apple SwiftData and Keychain.</p>
             </div>
         </section>
 
@@ -216,28 +225,37 @@
             <h2>2. Data Collection & Device Permissions</h2>
             <ul>
                 <li><strong>Personal Reading Data:</strong> Book titles, authors, page counts, spine drawings, and reading duration are kept offline on your device.</li>
-                <li><strong>Camera Access:</strong> The app requests camera permission solely to scan ISBN barcodes on physical books. No images or camera feeds are ever recorded, stored, or transmitted.</li>
+                <li><strong>Camera Access & ISBN Lookups:</strong> The app requests camera permission solely to scan ISBN barcodes on physical books. No images or camera feeds are ever recorded, stored, or shared. When you scan or search an ISBN, <em>only the queried ISBN number</em> (without any personal or device identifiers) is sent over HTTPS to public book metadata sources (D&amp;R, Google Books, and Open Library) to auto-fill title, author, and page count.</li>
                 <li><strong>Analytics:</strong> No third-party tracking or behavioral analytics SDKs are utilized.</li>
             </ul>
         </section>
 
         <section>
-            <h2>3. In-App Purchases (Carmen Plus)</h2>
-            <p>Carmen Plus purchases and features are handled directly via Apple's StoreKit framework.</p>
+            <h2>3. Free App &amp; Prior Purchases</h2>
+            <p><strong>Carmen: Cozy Book Tracker</strong> is completely free to use; no new in-app purchases or subscriptions are offered.</p>
             <ul>
-                <li>Payment is processed securely by Apple App Store. The developer does not have access to your payment or credit card details.</li>
-                <li>Purchases can be restored anytime on any device via the <strong>"Restore Purchases"</strong> button within the app.</li>
+                <li>For existing users who purchased Lifetime access in an earlier version, their unlocked content is preserved automatically via a read-only Apple StoreKit 2 entitlement check.</li>
+                <li>All prior transactions were processed securely by Apple App Store. The developer never has access to your payment, billing, or credit card details.</li>
             </ul>
         </section>
 
         <section>
-            <h2>4. Advertisements & Promotions</h2>
-            <p>The Application does not contain any third-party advertising networks or tracking software (such as Google AdMob). Only internal house announcements regarding the developer's own apps or updates may be displayed, with zero data collection involved.</p>
+            <h2>4. Advertisements &amp; Trackers</h2>
+            <p>The Application is completely ad-free and does not contain any third-party advertising networks, promotional banners, or tracking software (such as Google AdMob).</p>
         </section>
 
         <section>
-            <h2>5. Contact & Support</h2>
-            <p>For any privacy inquiries or support requests, please contact us at:</p>
+            <h2>5. Terms of Use (EULA)</h2>
+            <ul>
+                <li>The Application is licensed free of charge for personal, non-commercial use and is governed by <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple's Standard Licensed Application End User License Agreement (Standard EULA)</a>.</li>
+                <li>Billing and refund processes for any prior purchases made in earlier versions remain managed exclusively by Apple under App Store policies.</li>
+                <li>All original pixel artwork, character designs (Carmen), and visual assets remain the intellectual property of the developer.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>6. Contact & Support</h2>
+            <p>For any privacy, terms, or support inquiries, please contact us at:</p>
             <p><strong>Email:</strong> <a href="mailto:efsas06@icloud.com">efsas06@icloud.com</a></p>
         </section>
     </div>
